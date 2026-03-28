@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Faiza Ikram | Portfolio</title>
+  <meta name="description" content="Faiza Ikram - Computer Science student specializing in Web Development, Mobile Development & AI. FA22-BCS-142."/>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-script">Faiza</span><span class="brand-dot">.</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, World! 👋</p>
+        <h1 class="hero-name">I'm <span class="gradient-text">Faiza Ikram</span></h1>
+        <div class="hero-typewriter">
+          <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+        </div>
+        <p class="hero-desc">
+          Passionate Computer Science student crafting intelligent, responsive, and impactful digital experiences through code.
+        </p>
+        <div class="hero-badges">
+          <span class="badge"><i class="fas fa-id-card"></i> FA22-BCS-142</span>
+          <span class="badge"><i class="fas fa-university"></i> BS Computer Science</span>
+        </div>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary"><i class="fas fa-rocket"></i> View Projects</a>
+          <a href="#contact" class="btn btn-outline"><i class="fas fa-envelope"></i> Hire Me</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <div class="avatar-glow">
+          <img src="avatar.png" alt="Faiza Ikram" class="avatar-img" />
+        </div>
+        <div class="floating-card card-1">
+          <i class="fas fa-code"></i> Web Dev
+        </div>
+        <div class="floating-card card-2">
+          <i class="fas fa-mobile-alt"></i> Mobile Dev
+        </div>
+        <div class="floating-card card-3">
+          <i class="fas fa-brain"></i> AI / ML
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse"><div class="wheel"></div></div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      <div class="about-grid">
+        <div class="about-card glass">
+          <div class="about-icon"><i class="fas fa-user-graduate"></i></div>
+          <h3>Who I Am</h3>
+          <p>I'm <strong>Faiza Ikram</strong>, a dedicated Computer Science student (Reg# FA22-BCS-142) with a strong passion for building modern, scalable, and AI-powered applications. I love turning ideas into reality through clean code.</p>
+        </div>
+        <div class="about-card glass">
+          <div class="about-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>Education</h3>
+          <p><strong>BS Computer Science</strong><br/>Reg# FA22-BCS-142<br/>Key courses: Web Development, Mobile App Development, Artificial Intelligence, Machine Learning, Data Structures, Algorithms, Database Systems, OOP, Software Engineering</p>
+        </div>
+        <div class="about-card glass">
+          <div class="about-icon"><i class="fas fa-heart"></i></div>
+          <h3>Interests</h3>
+          <ul class="interest-list">
+            <li><i class="fas fa-check"></i> Full-Stack Web Development</li>
+            <li><i class="fas fa-check"></i> Android & Cross-Platform Mobile Apps</li>
+            <li><i class="fas fa-check"></i> AI & Machine Learning</li>
+            <li><i class="fas fa-check"></i> UI/UX Design</li>
+            <li><i class="fas fa-check"></i> Open Source Contribution</li>
+          </ul>
+        </div>
+        <div class="about-card glass">
+          <div class="about-icon"><i class="fas fa-bullseye"></i></div>
+          <h3>Career Goal</h3>
+          <p>To become a <strong>Full-Stack Developer</strong> and <strong>AI Engineer</strong> who builds impactful, intelligent software that solves real-world problems — blending creativity with cutting-edge technology.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+      <div class="skills-tabs">
+        <button class="tab-btn active" data-tab="web" id="tab-web">🌐 Web Dev</button>
+        <button class="tab-btn" data-tab="mobile" id="tab-mobile">📱 Mobile Dev</button>
+        <button class="tab-btn" data-tab="ai" id="tab-ai">🤖 AI / ML</button>
+        <button class="tab-btn" data-tab="cs" id="tab-cs">💻 CS Core</button>
+      </div>
+
+      <div class="tab-content active" id="tab-web-content">
+        <div class="skills-grid">
+          <div class="skill-card glass" data-level="90">
+            <div class="skill-icon web"><i class="fab fa-html5"></i></div>
+            <h4>HTML5</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+            <span class="skill-pct">90%</span>
+          </div>
+          <div class="skill-card glass" data-level="85">
+            <div class="skill-icon web"><i class="fab fa-css3-alt"></i></div>
+            <h4>CSS3 / Tailwind</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+            <span class="skill-pct">85%</span>
+          </div>
+          <div class="skill-card glass" data-level="80">
+            <div class="skill-icon web"><i class="fab fa-js-square"></i></div>
+            <h4>JavaScript / TypeScript</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+            <span class="skill-pct">80%</span>
+          </div>
+          <div class="skill-card glass" data-level="75">
+            <div class="skill-icon web"><i class="fab fa-react"></i></div>
+            <h4>React.js / Next.js</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
+            <span class="skill-pct">75%</span>
+          </div>
+          <div class="skill-card glass" data-level="70">
+            <div class="skill-icon web"><i class="fab fa-node-js"></i></div>
+            <h4>Node.js / Express</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
+            <span class="skill-pct">70%</span>
+          </div>
+          <div class="skill-card glass" data-level="72">
+            <div class="skill-icon web"><i class="fas fa-database"></i></div>
+            <h4>MongoDB / SQL</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width:72%"></div></div>
+            <span class="skill-pct">72%</span>
+          </div>
+          <div class="skill-card glass" data-level="68">
+            <div class="skill-icon web"><i class="fab fa-php"></i></div>
+            <h4>PHP / Laravel</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width:68%"></div></div>
+            <span class="skill-pct">68%</span>
+          </div>
+          <div class="skill-card glass" data-level="65">
+            <div class="skill-icon web"><i class="fab fa-git-alt"></i></div>
+            <h4>REST APIs / Firebase</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div>
+            <span class="skill-pct">65%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-mobile-content">
+        <div class="skills-grid">
+          <div class="skill-card glass" data-level="80">
+            <div class="skill-icon mobile"><i class="fab fa-android"></i></div>
+            <h4>Android (Kotlin/Java)</h4>
+            <div class="skill-bar"><div class="skill-fill mobile-fill" style="width:80%"></div></div>
+            <span class="skill-pct">80%</span>
+          </div>
+          <div class="skill-card glass" data-level="75">
+            <div class="skill-icon mobile"><i class="fab fa-react"></i></div>
+            <h4>React Native</h4>
+            <div class="skill-bar"><div class="skill-fill mobile-fill" style="width:75%"></div></div>
+            <span class="skill-pct">75%</span>
+          </div>
+          <div class="skill-card glass" data-level="70">
+            <div class="skill-icon mobile"><i class="fas fa-mobile-alt"></i></div>
+            <h4>Flutter / Dart</h4>
+            <div class="skill-bar"><div class="skill-fill mobile-fill" style="width:70%"></div></div>
+            <span class="skill-pct">70%</span>
+          </div>
+          <div class="skill-card glass" data-level="65">
+            <div class="skill-icon mobile"><i class="fab fa-apple"></i></div>
+            <h4>iOS Basics (Swift)</h4>
+            <div class="skill-bar"><div class="skill-fill mobile-fill" style="width:65%"></div></div>
+            <span class="skill-pct">65%</span>
+          </div>
+          <div class="skill-card glass" data-level="72">
+            <div class="skill-icon mobile"><i class="fas fa-layer-group"></i></div>
+            <h4>Firebase Integration</h4>
+            <div class="skill-bar"><div class="skill-fill mobile-fill" style="width:72%"></div></div>
+            <span class="skill-pct">72%</span>
+          </div>
+          <div class="skill-card glass" data-level="68">
+            <div class="skill-icon mobile"><i class="fas fa-cloud"></i></div>
+            <h4>REST API Integration</h4>
+            <div class="skill-bar"><div class="skill-fill mobile-fill" style="width:68%"></div></div>
+            <span class="skill-pct">68%</span>
+          </div>
+          <div class="skill-card glass" data-level="60">
+            <div class="skill-icon mobile"><i class="fas fa-store"></i></div>
+            <h4>Play Store Deployment</h4>
+            <div class="skill-bar"><div class="skill-fill mobile-fill" style="width:60%"></div></div>
+            <span class="skill-pct">60%</span>
+          </div>
+          <div class="skill-card glass" data-level="65">
+            <div class="skill-icon mobile"><i class="fas fa-palette"></i></div>
+            <h4>UI/UX for Mobile</h4>
+            <div class="skill-bar"><div class="skill-fill mobile-fill" style="width:65%"></div></div>
+            <span class="skill-pct">65%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-ai-content">
+        <div class="skills-grid">
+          <div class="skill-card glass" data-level="78">
+            <div class="skill-icon ai"><i class="fab fa-python"></i></div>
+            <h4>Python</h4>
+            <div class="skill-bar"><div class="skill-fill ai-fill" style="width:78%"></div></div>
+            <span class="skill-pct">78%</span>
+          </div>
+          <div class="skill-card glass" data-level="72">
+            <div class="skill-icon ai"><i class="fas fa-brain"></i></div>
+            <h4>Machine Learning</h4>
+            <div class="skill-bar"><div class="skill-fill ai-fill" style="width:72%"></div></div>
+            <span class="skill-pct">72%</span>
+          </div>
+          <div class="skill-card glass" data-level="68">
+            <div class="skill-icon ai"><i class="fas fa-network-wired"></i></div>
+            <h4>Deep Learning (TensorFlow/Keras)</h4>
+            <div class="skill-bar"><div class="skill-fill ai-fill" style="width:68%"></div></div>
+            <span class="skill-pct">68%</span>
+          </div>
+          <div class="skill-card glass" data-level="65">
+            <div class="skill-icon ai"><i class="fas fa-robot"></i></div>
+            <h4>NLP & Chatbots</h4>
+            <div class="skill-bar"><div class="skill-fill ai-fill" style="width:65%"></div></div>
+            <span class="skill-pct">65%</span>
+          </div>
+          <div class="skill-card glass" data-level="70">
+            <div class="skill-icon ai"><i class="fas fa-chart-line"></i></div>
+            <h4>Data Analysis (Pandas/NumPy)</h4>
+            <div class="skill-bar"><div class="skill-fill ai-fill" style="width:70%"></div></div>
+            <span class="skill-pct">70%</span>
+          </div>
+          <div class="skill-card glass" data-level="60">
+            <div class="skill-icon ai"><i class="fas fa-eye"></i></div>
+            <h4>Computer Vision (OpenCV)</h4>
+            <div class="skill-bar"><div class="skill-fill ai-fill" style="width:60%"></div></div>
+            <span class="skill-pct">60%</span>
+          </div>
+          <div class="skill-card glass" data-level="62">
+            <div class="skill-icon ai"><i class="fas fa-flask"></i></div>
+            <h4>Scikit-Learn</h4>
+            <div class="skill-bar"><div class="skill-fill ai-fill" style="width:62%"></div></div>
+            <span class="skill-pct">62%</span>
+          </div>
+          <div class="skill-card glass" data-level="55">
+            <div class="skill-icon ai"><i class="fas fa-lightbulb"></i></div>
+            <h4>Generative AI / LLMs</h4>
+            <div class="skill-bar"><div class="skill-fill ai-fill" style="width:55%"></div></div>
+            <span class="skill-pct">55%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-cs-content">
+        <div class="skills-grid">
+          <div class="skill-card glass">
+            <div class="skill-icon cs"><i class="fas fa-code-branch"></i></div>
+            <h4>Data Structures & Algorithms</h4>
+            <div class="skill-bar"><div class="skill-fill cs-fill" style="width:82%"></div></div>
+            <span class="skill-pct">82%</span>
+          </div>
+          <div class="skill-card glass">
+            <div class="skill-icon cs"><i class="fas fa-layer-group"></i></div>
+            <h4>OOP (C++ / Java / Python)</h4>
+            <div class="skill-bar"><div class="skill-fill cs-fill" style="width:85%"></div></div>
+            <span class="skill-pct">85%</span>
+          </div>
+          <div class="skill-card glass">
+            <div class="skill-icon cs"><i class="fas fa-database"></i></div>
+            <h4>Database Management (DBMS)</h4>
+            <div class="skill-bar"><div class="skill-fill cs-fill" style="width:75%"></div></div>
+            <span class="skill-pct">75%</span>
+          </div>
+          <div class="skill-card glass">
+            <div class="skill-icon cs"><i class="fas fa-project-diagram"></i></div>
+            <h4>Software Engineering</h4>
+            <div class="skill-bar"><div class="skill-fill cs-fill" style="width:72%"></div></div>
+            <span class="skill-pct">72%</span>
+          </div>
+          <div class="skill-card glass">
+            <div class="skill-icon cs"><i class="fas fa-terminal"></i></div>
+            <h4>Operating Systems</h4>
+            <div class="skill-bar"><div class="skill-fill cs-fill" style="width:70%"></div></div>
+            <span class="skill-pct">70%</span>
+          </div>
+          <div class="skill-card glass">
+            <div class="skill-icon cs"><i class="fas fa-network-wired"></i></div>
+            <h4>Computer Networks</h4>
+            <div class="skill-bar"><div class="skill-fill cs-fill" style="width:68%"></div></div>
+            <span class="skill-pct">68%</span>
+          </div>
+          <div class="skill-card glass">
+            <div class="skill-icon cs"><i class="fab fa-git-alt"></i></div>
+            <h4>Git & GitHub</h4>
+            <div class="skill-bar"><div class="skill-fill cs-fill" style="width:80%"></div></div>
+            <span class="skill-pct">80%</span>
+          </div>
+          <div class="skill-card glass">
+            <div class="skill-icon cs"><i class="fas fa-shield-alt"></i></div>
+            <h4>Cybersecurity Basics</h4>
+            <div class="skill-bar"><div class="skill-fill cs-fill" style="width:58%"></div></div>
+            <span class="skill-pct">58%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card glass">
+          <div class="project-top web-proj">
+            <i class="fas fa-globe-asia"></i>
+            <span class="proj-tag">Web Development</span>
+          </div>
+          <h3>E-Commerce Platform</h3>
+          <p>A full-stack e-commerce web app with user authentication, product management, cart system, and payment integration using React.js, Node.js, and MongoDB.</p>
+          <div class="proj-tech">
+            <span>React</span><span>Node.js</span><span>MongoDB</span><span>Stripe</span>
+          </div>
+          <a href="#contact" class="proj-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-top mobile-proj">
+            <i class="fas fa-mobile-alt"></i>
+            <span class="proj-tag">Mobile Development</span>
+          </div>
+          <h3>Task Manager App</h3>
+          <p>A cross-platform productivity app built with Flutter, featuring task scheduling, reminders, priority tagging, and cloud sync powered by Firebase.</p>
+          <div class="proj-tech">
+            <span>Flutter</span><span>Dart</span><span>Firebase</span><span>Notifications</span>
+          </div>
+          <a href="#contact" class="proj-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+        </div>
+
+        <div class="project-card glass featured-card">
+          <div class="featured-badge">⭐ Featured</div>
+          <div class="project-top ai-proj">
+            <i class="fas fa-microphone-alt"></i>
+            <span class="proj-tag">AI / Machine Learning</span>
+          </div>
+          <h3>Speech Emotion Recognition <span class="live-chip">🟢 Live</span></h3>
+          <p>A full-stack AI web application that detects human emotions (Happy, Sad, Angry, Fearful, Neutral, etc.) from speech audio in real-time using deep learning CNNs & LSTMs, with Google Sign-In authentication and a beautiful React dashboard.</p>
+          <div class="proj-tech">
+            <span>Python</span><span>TensorFlow</span><span>FastAPI</span><span>React</span><span>Firebase</span><span>Vercel</span>
+          </div>
+          <a href="https://speech-emotion-recognition-ashen.vercel.app/signin" target="_blank" rel="noopener" class="proj-link"><i class="fas fa-external-link-alt"></i> View Live Project</a>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-top mobile-proj">
+            <i class="fas fa-utensils"></i>
+            <span class="proj-tag">Mobile Development</span>
+          </div>
+          <h3>Food Delivery App</h3>
+          <p>An Android food delivery application with real-time order tracking, restaurant listing, menu browsing, and secure payments built with Kotlin and Google Maps API.</p>
+          <div class="proj-tech">
+            <span>Kotlin</span><span>Android</span><span>Google Maps</span><span>Firebase</span>
+          </div>
+          <a href="#contact" class="proj-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-top ai-proj">
+            <i class="fas fa-heartbeat"></i>
+            <span class="proj-tag">AI / ML</span>
+          </div>
+          <h3>Disease Prediction System</h3>
+          <p>An AI-powered web application that predicts diseases based on symptoms using Random Forest and SVM classifiers trained on medical datasets.</p>
+          <div class="proj-tech">
+            <span>Python</span><span>Scikit-learn</span><span>Django</span><span>ML</span>
+          </div>
+          <a href="#contact" class="proj-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-top web-proj">
+            <i class="fas fa-comments"></i>
+            <span class="proj-tag">Web Development</span>
+          </div>
+          <h3>Real-Time Chat App</h3>
+          <p>A real-time messaging platform with group chats, media sharing, online presence indicators, and end-to-end encryption using Socket.io and Node.js.</p>
+          <div class="proj-tech">
+            <span>Socket.io</span><span>Node.js</span><span>React</span><span>MongoDB</span>
+          </div>
+          <a href="#contact" class="proj-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      <p class="contact-sub">I'm always open to new opportunities, collaborations, and exciting projects. Let's build something amazing together!</p>
+      <div class="contact-grid">
+        <div class="contact-info glass">
+          <div class="contact-item">
+            <div class="c-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:faizaikram787@gmail.com">faizaikram787@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="c-icon"><i class="fas fa-id-card"></i></div>
+            <div>
+              <strong>Registration #</strong>
+              <span>FA22-BCS-142</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="c-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <strong>Location</strong>
+              <span>Pakistan 🇵🇰</span>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="mailto:faizaikram787@gmail.com" class="social-btn gmail" title="Gmail"><i class="fas fa-envelope"></i></a>
+            <a href="https://github.com" class="social-btn github" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com" class="social-btn linkedin" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <form class="contact-form glass" id="contactForm">
+          <div class="form-group">
+            <label for="from_name">Your Name</label>
+            <input type="text" id="from_name" name="from_name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="reply_to">Your Email</label>
+            <input type="email" id="reply_to" name="reply_to" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Let's collaborate!" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width" id="sendBtn">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="brand-script">Faiza Ikram</span>
+      <p>© 2025 Faiza Ikram · FA22-BCS-142 · Built with 💜 &amp; Code</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
